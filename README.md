@@ -15,3 +15,7 @@ Tech Stack & Methodology
 
 Dashboard Preview
       - The dashboard features four distinct views: Category Profitability, Regional Matrix, Overall Strategic Performance, and the Top 5 Urgent Risks.
+
+<p align="center">
+  <img src="executive_dashboard.png" width="800">
+</p>
