@@ -3,6 +3,8 @@
 ## Project Overview
 This project demonstrates an end-to-end data analysis pipeline for a retail environment. Using a dataset of 1,000+ transactions, I applied Python to extract financial insights and develop an automated inventory management system.
 
+**What I did:** I built this analysis end to end: the cleaning, the reorder-point logic, the stock-status tagging, the priority risk score, and the dashboard.
+
 ## Core Features & Business Logic
 I implemented three key analytical layers to transform raw data into decision-making tools:
 
